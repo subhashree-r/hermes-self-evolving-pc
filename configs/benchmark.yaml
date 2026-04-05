@@ -1,0 +1,27 @@
+tblite:
+  hf_dataset: "NousResearch/openthoughts-tblite"
+  hf_split: "train"
+  cache_dir: "data/tasks"
+  splits_dir: "data/splits"
+  # Distribution: easy=24, medium=43, hard=28, expert/very-hard=5
+  # Eval = 30 tasks stratified; remainder = train
+  eval_difficulty_counts:
+    easy: 7
+    medium: 13
+    hard: 8
+    expert: 2
+
+docker:
+  timeout_seconds: 120           # per task execution (per bash call)
+  timeout_seconds_qemu: 300      # aarch64 + QEMU emulation is ~3-5x slower
+  max_turns: 15                  # max ReAct turns per task
+  parallel_workers: 4            # concurrent Docker containers during rollout
+  # On aarch64 reduce parallelism: QEMU + 4 containers can spike CPU
+  parallel_workers_qemu: 2
+  mem_limit: "4g"
+  cpu_period: 100000
+  cpu_quota: 200000              # 2 CPUs per container
+
+rollout:
+  k: 4                           # attempts per training task per cycle
+  min_successes: 20              # minimum successes needed to proceed to training

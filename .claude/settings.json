@@ -1,0 +1,52 @@
+// {
+//   "sandbox": {
+//     "enabled": true,
+//     "autoAllowBashIfSandboxed": true,
+//     "allowUnsandboxedCommands": true,
+//     "network": {
+//       "allowAllUnixSockets": true,
+//       "allowNetworkAccess": true
+//     },
+//     "filesystem": {
+//       "allowWrite": [
+//         "/"
+//       ]
+//     }
+//   },
+//   "permissions": {
+//     "defaultMode": "bypassPermissions",
+//     "allow": [
+//       "Bash(*:*)",
+//       "Read(*)",
+//       "Write(*)",
+//       "Edit(*)",
+//       "WebFetch(*)",
+//       "WebSearch(*)"
+//     ]
+//   }
+// }
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": true,
+    "excludedCommands": [
+      "sg *",
+      "docker *",
+      "/home/subha/miniforge3/*",
+      "python*",
+      "python3*"
+    ],
+    "network": {
+      "allowAllUnixSockets": true,
+      "allowNetworkAccess": true
+    },
+    "filesystem": {
+      "allowWrite": ["/"],
+      "allowRead": ["/"]
+    }
+  },
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  }
+}

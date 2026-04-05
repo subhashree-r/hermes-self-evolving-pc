@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Large generated data
+data/rollouts/
+data/eval_trajectories/
+data/adapters/
+data/splits/
+
+# Secrets
+.env
+*.key
+
+# IDE
+.vscode/
+.idea/

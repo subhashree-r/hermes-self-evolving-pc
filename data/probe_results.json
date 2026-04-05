@@ -1,0 +1,72 @@
+[
+  {
+    "task_id": "pandas-etl",
+    "difficulty": "easy",
+    "category": "data-science",
+    "passed": false,
+    "elapsed_s": 389.68590984493494,
+    "n_turns": 4,
+    "last_llm": "The script has been executed successfully, and the input CSV file `/app/data.csv` has been transformed and saved as `/app/result.csv` according to the specified requirements. The final CSV file contai",
+    "grade_tail": "al environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.\n\n[notice] A new release of pip is available: 25.3 -> 26.0.1\n[notice] To update, run: pip install --upgrade pip\nWARNING: Running pip as the 'r"
+  },
+  {
+    "task_id": "cosign-keyless-signing",
+    "difficulty": "easy",
+    "category": "security",
+    "passed": false,
+    "elapsed_s": 5.34977099718526,
+    "n_turns": 0,
+    "last_llm": "(no answer)",
+    "grade_tail": "(no output)"
+  },
+  {
+    "task_id": "raft-log-repair-concurrent-access",
+    "difficulty": "easy",
+    "category": "software-engineering",
+    "passed": false,
+    "elapsed_s": 375.30645086523145,
+    "n_turns": 0,
+    "last_llm": "(no answer)",
+    "grade_tail": "(no output)"
+  },
+  {
+    "task_id": "vimscript-vim-quine",
+    "difficulty": "easy",
+    "category": "software-engineering",
+    "passed": false,
+    "elapsed_s": 579.224381878972,
+    "n_turns": 1,
+    "last_llm": "I'll create the \"LayoutQuine\" Vimscript plugin that replicates the current Vim layout. This plugin will save the current layout state to a specified file and then recreate it using canonical Vim comma",
+    "grade_tail": " = subprocess.run(cmd, capture_output=True, text=True, cwd=\"/app\")\n>           assert result.returncode == 0, f\"Vim command failed: {result.stderr}\"\nE           AssertionError: Vim command failed: \nE           assert 1 == 0\nE            +  where 1 = CompletedProcess(args=['vim', '-Es', '-u', 'NONE',"
+  },
+  {
+    "task_id": "neural-architecture-search-final",
+    "difficulty": "medium",
+    "category": "machine-learning",
+    "passed": false,
+    "elapsed_s": 5.371917823795229,
+    "n_turns": 0,
+    "last_llm": "(no answer)",
+    "grade_tail": "(no output)"
+  },
+  {
+    "task_id": "iris-dataset-classification",
+    "difficulty": "medium",
+    "category": "data_science",
+    "passed": false,
+    "elapsed_s": 197.33144155982882,
+    "n_turns": 4,
+    "last_llm": "The Python script has been executed successfully. The required files have been generated with the correct data as per the instructions. The accuracy of the model has been saved in `sol.csv`, the predi",
+    "grade_tail": " 0.8333\nScore: 1.0\n\u2713 Grader validation completed. Score: 1.0 written to reward.txt\n=========================== short test summary info ============================\nPASSED ../tests/test_outputs.py::test_grader_validation\n============================== 1 passed in 12.49s =============================="
+  },
+  {
+    "task_id": "python-api-rate-limit",
+    "difficulty": "medium",
+    "category": "software-engineering",
+    "passed": false,
+    "elapsed_s": 469.7104517966509,
+    "n_turns": 1,
+    "last_llm": "I'll fix the rate limiter implementation and generate the required files. Let's start by creating the necessary files and verifying their contents.\n\n<bash>\n# Create sample config file\necho '{\"default_",
+    "grade_tail": "/tmp/test_suite.sh: line 15: uvx: command not found\n/tmp/test_suite.sh: line 21: [: -eq: unary operator expected"
+  }
+]

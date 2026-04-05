@@ -1,0 +1,10 @@
+model_name: "Qwen/Qwen3-8B-AWQ"
+vllm_port: 8000
+vllm_host: "localhost"
+gpu_memory_utilization: 0.50   # leaves ~64GB for training
+max_model_len: 4096
+enable_lora: true
+max_lora_rank: 16
+quantization: "awq"
+dtype: "half"
+trust_remote_code: true
